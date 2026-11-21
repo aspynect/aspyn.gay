@@ -41,17 +41,17 @@
     <a rel="noreferrer" href="https://lyn.place" target="_blank">
         <img src="https://lyn.place/cpk/img/badge.gif" alt="lyncpk" title="lyh 🥀">
     </a>
+    <a rel="noreferrer" href="https://dykebunny.neocities.org/" target="_blank">
+        <img src="https://dykebunny.neocities.org/cute88x31buttons/rabbitgirlkris88x31.png" alt="kris" title="not deltarune i think">
+    </a>
     <a rel="noreferrer" href="https://sapphic.moe" target="_blank">
         <img src="https://sapphic.moe/buttons/sapphic.png" alt="chloe" title="chloe buny">
-    </a>
-    <a rel="noreferrer" href="https://aspen.me.uk" target="_blank">
-        <img src="https://aspen.me.uk/88x31.gif" alt="aspen-ae1" title="the other one...">
     </a>
     <a rel="noreferrer" href="https://www.wangleline.com/" target="_blank">
         <img src="https://www.wangleline.com/8831.png" alt="wangleline" title="line bunny">
     </a>
-    <a rel="noreferrer" href="https://irselr.neocities.org/" target="_blank">
-        <img src="https://irselr.neocities.org/badges/iris_web_badge.gif" alt="iris eller" title="irselr">
+    <a rel="noreferrer" href="https://raingirll.github.io/" target="_blank">
+        <img src="https://raingirll.github.io/badges/raingirl_badge.gif" alt="raingirll" title="girl . of rain">
     </a>
     <a rel="noreferrer" href="https://june.pet/" target="_blank">
         <img src="https://files.june.pet/88x31.png" alt="june" title="fops">
@@ -62,23 +62,14 @@
     <a rel="noreferrer" href="https://uwx.github.io" target="_blank">
         <img src="https://uwx.github.io/uwx.png" alt="max" title="max ine">
     </a>
-    <a rel="noreferrer" href="https://dykebunny.neocities.org/" target="_blank">
-        <img src="https://dykebunny.neocities.org/cute88x31buttons/rabbitgirlkris88x31.png" alt="kris" title="not deltarune i think">
-    </a>
     <a rel="noreferrer" href="https://kataryn.com" target="_blank">
         <img src="/assets/badges/friends/kataryn.png" alt="kataryn" title="cinder fusic">
     </a>
-    <a rel="noreferrer" href="https://fuckitimjem.neocities.org" target="_blank">
-        <img src="https://fuckitimjem.neocities.org/icons/badges/jem.gif" alt="jem" title="jem.">
+    <a rel="noreferrer" href="https://n1ark.com/" target="_blank">
+        <img src="https://n1ark.com/banner.gif" alt="opale" title="opale">
     </a>
     <a rel="noreferrer" href="https://daniboi.dog" target="_blank">
         <img src="https://daniboi.dog/images/badge.png" alt="dani" title="dani .">
-    </a>
-    <a rel="noreferrer" href="https://bugmu.sh/" target="_blank">
-        <img src="https://bugmu.sh/assets/images/88x31.gif" alt="bugmush" title="bug. mush.">
-    </a>
-    <a rel="noreferrer" href="https://www.tobedetermined.online/" target="_blank">
-        <img src="https://fuckitimjem.neocities.org/icons/badges/tbd2.png" alt="tobedtermined" title="tbd">
     </a>
 
     <br>
