@@ -113,7 +113,7 @@
         lost, but i’ve been able to manage to enjoy music again. it makes me
         really happy</p>
         <h3 id="c-make-more-music">03c: make more music</h3>
-        <p>technically did this? i made a song that didn’t get released due to
+        <p>i. technically did this? i made a song that didn’t get released due to
         #interpersonal reasons but also i participated in sleepy.tapes 7! music
         isn’t really my thing but i do enjoy it occasionally</p>
         <h3 id="d-finish-dragon-ball">03d: finish dragon ball</h3>
