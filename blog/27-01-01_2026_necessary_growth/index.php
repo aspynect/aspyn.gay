@@ -120,6 +120,7 @@
         <p>fuckin did that shitttt</p>
         <p>this is the message i sent a bunch of people:</p>
         <p>in the past year ive officially finished All of dragon ball with my sister i’ve constructed what is in my mind a “complete” watch order which is everything we’ve watched</p>
+        <br>
         <p>Dragon Ball (1-end)</p>
         <p>[Special] Goku’s Traffic Safety</p>
         <p>[Special] Goku’s Fire Brigade</p>
