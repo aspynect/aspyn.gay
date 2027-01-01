@@ -6,7 +6,7 @@
     <title>aspyn blog: 2026: the year after the year of the setup i guess</title>
     <link rel="stylesheet" href="/styles.css">
     <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
-    <meta property="og:title" content="2025: the year of setup" />
+    <meta property="og:title" content="2026: the year after the year of the setup i guess" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://aspyn.gay/blog/27-01-01_2026_necessary_growth" />
     <meta property="og:image" content="https://aspyn.gay/assets/favicon.png" />
