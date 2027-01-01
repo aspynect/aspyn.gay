@@ -119,42 +119,78 @@
         <h3 id="d-finish-dragon-ball">03d: finish dragon ball</h3>
         <p>fuckin did that shitttt</p>
         <p>this is the message i sent a bunch of people:</p>
-        <p>in the past year ive officially finished All of dragon ball with my
-        sister i’ve constructed what is in my mind a “complete” watch order
-        which is everything we’ve watched Dragon Ball (1-end) [Special] Goku’s
-        Traffic Safety [Special] Goku’s Fire Brigade</p>
-        <p>[Movie] Curse of the Blood Rubies [Movie] Sleeping Princess in
-        Devil’s Castle [Movie] Mystical Adventure</p>
+        <p>in the past year ive officially finished All of dragon ball with my sister i’ve constructed what is in my mind a “complete” watch order which is everything we’ve watched</p>
+        <p>Dragon Ball (1-end)</p>
+        <p>[Special] Goku’s Traffic Safety</p>
+        <p>[Special] Goku’s Fire Brigade</p>
+
+        <p>[Movie] Curse of the Blood Rubies</p>
+        <p>[Movie] Sleeping Princess in Devil’s Castle</p>
+        <p>[Movie] Mystical Adventure</p>
+
         <p>[Movie] The Path to Power</p>
-        <p>[Live Action Movie] Son Goku Fights, Son Goku Wins [Live Action
-        Movie] The Magic Begins [Live Action Movie] Dragonball Evolution</p>
-        <p>[Movie] Dead Zone Dragon Ball Z (1-39) OR Dragon Ball Z Kai (1-18)
-        [Movie] World’s Strongest Dragon Ball Z (40-54) OR Dragon Ball Z Kai
-        (19-24) [Movie] Tree Of Might Dragon Ball Z (55-66) OR Dragon Ball Z Kai
-        (25-30) [Movie] Lord Slug Dragon Ball Z (67-76) OR Dragon Ball Z Kai
-        (31-35) [Special] Bardock - The Father of Goku [Special] Episode of
-        Bardock Dragon Ball Z (77-107) OR Dragon Ball Z Kai (36-49) [Movie]
-        Cooler’s Revenge Dragon Ball Z (108-134) OR Dragon Ball Z Kai (50-62)
-        [Special] History of Trunks Dragon Ball Z (135-146) OR Dragon Ball Z Kai
-        (63-71) [Movie] Super Android 13! Dragon Ball Z (147-174) OR Dragon Ball
-        Z Kai (72-86) [Movie] The Return of Cooler [Movie] Broly: The Legendary
-        Super Saiyan [Special] Plan to Eradicate the Saiyans (1993) Dragon Ball
-        Z (175-194) OR Dragon Ball Z Kai (87-98) [Movie] Bojack Unbound Dragon
-        Ball Z (195-211) OR Dragon Ball Z Kai (99-107) [Special] We’ll Show You
-        Everything: Forget the Year’s Cares with Dragon Ball Z! Dragon Ball
-        Z(212-220) OR Dragon Ball Z Kai (108-114) [Movie] Broly - Second Coming
-        Dragon Ball Z (221-226) [Movie] Bio-Broly Dragon Ball Z (227-253) OR
-        Dragon Ball Z Kai (115-140) [Movie] Fusion Reborn Dragon Ball Z
-        (254-291) OR Dragon Ball Z Kai (141-167) [Movie] Wrath of the Dragon
-        [Special] Atsumare! Goku World</p>
-        <p>Dragon Ball Daima (1-20) [Special] Yo! Son Goku and His Friends
-        Return Dragon Ball GT (1-64) [Special] A Hero’s Legacy</p>
-        <p>[Movie] Battle of Gods [Movie] Ressurection ‘F’</p>
+
+        <p>[Live Action Movie] Son Goku Fights, Son Goku Wins</p>
+        <p>[Live Action Movie] The Magic Begins</p>
+        <p>[Live Action Movie] Dragonball Evolution</p>
+
+        <br>
+
+        <p>[Movie] Dead Zone</p>
+        <p>Dragon Ball Z (1-39) OR Dragon Ball Z Kai (1-18)</p>
+        <p>[Movie] World’s Strongest</p>
+        <p>Dragon Ball Z (40-54) OR Dragon Ball Z Kai (19-24)</p>
+        <p>[Movie] Tree Of Might</p>
+        <p>Dragon Ball Z (55-66) OR Dragon Ball Z Kai (25-30)</p>
+        <p>[Movie] Lord Slug</p>
+        <p>Dragon Ball Z (67-76) OR Dragon Ball Z Kai (31-35)</p>
+        <p>[Special] Bardock - The Father of Goku</p>
+        <p>[Special] Episode of Bardock</p>
+        <p>Dragon Ball Z (77-107) OR Dragon Ball Z Kai (36-49)</p>
+        <p>[Movie] Cooler’s Revenge</p>
+        <p>Dragon Ball Z (108-134) OR Dragon Ball Z Kai (50-62)</p>
+        <p>[Special] History of Trunks</p>
+        <p>Dragon Ball Z (135-146) OR Dragon Ball Z Kai (63-71)</p>
+        <p>[Movie] Super Android 13!</p>
+        <p>Dragon Ball Z (147-174) OR Dragon Ball Z Kai (72-86)</p>
+        <p>[Movie] The Return of Cooler</p>
+        <p>[Movie] Broly: The Legendary Super Saiyan</p>
+        <p>[Special] Plan to Eradicate the Saiyans (1993)</p>
+        <p>Dragon Ball Z (175-194) OR Dragon Ball Z Kai (87-98)</p>
+        <p>[Movie] Bojack Unbound</p>
+        <p>Dragon Ball Z (195-211) OR Dragon Ball Z Kai (99-107)</p>
+        <p>[Special] We’ll Show You Everything: Forget the Year’s Cares with Dragon Ball Z!</p>
+        <p>Dragon Ball Z (212-220) OR Dragon Ball Z Kai (108-114)</p>
+        <p>[Movie] Broly - Second Coming</p>
+        <p>Dragon Ball Z (221-226)</p>
+        <p>[Movie] Bio-Broly</p>
+        <p>Dragon Ball Z (227-253) OR Dragon Ball Z Kai (115-140)</p>
+        <p>[Movie] Fusion Reborn</p>
+        <p>Dragon Ball Z (254-291) OR Dragon Ball Z Kai (141-167)</p>
+        <p>[Movie] Wrath of the Dragon</p>
+        <p>[Special] Atsumare! Goku World</p>
+
+        <br>
+
+        <p>Dragon Ball Daima (1-20)</p>
+        <p>[Special] Yo! Son Goku and His Friends Return</p>
+        <p>Dragon Ball GT (1-64)</p>
+        <p>[Special] A Hero’s Legacy</p>
+
+        <br>
+
+        <p>[Movie] Battle of Gods</p>
+        <p>[Movie] Ressurection ‘F’</p>
+
         <p>[Crossover Special] One Piece (590) OR Toriko (99)</p>
+
         <p>Dragon Ball Super (1-end) OR Dragon Ball Super: Beerus (1-end)</p>
-        <p>[Movie] Dragon Ball Super: Broly [Movie] Dragon Ball Super: Super
-        Hero</p>
+
+        <p>[Movie] Dragon Ball Super: Broly</p>
+        <p>[Movie] Dragon Ball Super: Super Hero</p>
+
         <p>Super Dragon Ball Heroes [1-56]</p>
+        <br>
         <p>it’s a ballpark of about 300 hours of media. i oneeeee year. bosh</p>
         <p>obviously all of this isn’t necessary to watch if you wish to enjoy
         dragon ball. but, fuck was it fun. i had a blast :&gt;m maybe im a
