@@ -146,5 +146,5 @@ i'm learning guilty gear strive right now. i want to actually try and get good a
 ### 03d: idk man grind away
 get my money up. yup. thats the post
 
-# conclusion
+## conclusion
 idk man. im done resting on my laurels. this year was good to me but also exposed all the ways i've been failing. this year i get better

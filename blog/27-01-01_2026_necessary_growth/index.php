@@ -179,7 +179,7 @@
         them. it means something to me</p>
         <h3 id="d-idk-man-grind-away">03d: idk man grind away</h3>
         <p>get my money up. yup. thats the post</p>
-        <h3 id="conclusion">conclusion</h3>
+        <h2 id="conclusion">conclusion</h2>
         <p>idk man. im done resting on my laurels. this year was good to me but
         also exposed all the ways i’ve been failing. this year i get better</p>
     </main>
