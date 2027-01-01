@@ -12,6 +12,12 @@
     <main>
         <div id="infoboxcontainer">
             <div class="infobox">
+                <a href="27-01-01_2026_necessary_growth"><h1>the year after the year of the setup i guess</h1></a>
+                <p>~ oops! rested on my laurels. my fault</p>
+                <p>~ 1/1/27</p>
+                <p>~ Words: 1,559</p>
+            </div>
+            <div class="infobox">
                 <a href="26-01-29_stereo_hearts_media_that_grows_with_you"><h1>stereo hearts: on media that grows with you</h1></a>
                 <p>~ when this song shuffled on over the speakers at work today, i saw it in a way i hadn't ever before</p>
                 <p>~ 1/29/26</p>
